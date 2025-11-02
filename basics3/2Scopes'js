@@ -1,0 +1,35 @@
+if(true){
+let a= 60; console.log(a);
+const b= 50; console.log(b);
+var c= 40;console.log(c);   // it is scop free it can be printed outside the scope or block 
+}
+
+// nested functions
+function one(){
+    const userNam ="kush";
+
+    function two(){
+        const website ="laptop";
+        console.log(userNam);
+    }
+    //console.log(website);  -> this cwill throw error as a parent can not access child function
+
+    two()
+}
+one() // runs first/parent function
+
+
+
+//---------------------------------------------------------------------------------------------------------------------------------
+//ways to create functions
+// normal -> for which we can pass any type of argument before declaring the function 
+one(3)
+function one(num1){
+    return num1 + 1;
+}
+
+//variable func-> this type hwere first we have to decalre a function then we only we need to call or pass aguments
+const two = function(num2){
+    return num2 + 2;
+}
+console.log(two(2));
